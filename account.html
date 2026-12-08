@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account | Pizza Point</title>
+    <link rel="stylesheet" href="dhyey.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="header">
+    <div class="container nav">
+        <a href="index.html" class="logo"><span>🍕</span> Pizza Point</a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
+        <nav id="primary-navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="menu.html">Menu</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+            <a href="account.html" class="active">Account</a>
+        </nav>
+        <div class="nav-actions">
+            <button class="icon-btn" id="search-open" type="button" aria-label="Search website" title="Search">⌕</button>
+            <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch theme">☾</button>
+            <a href="menu.html" class="nav-btn">Order Now</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="page-heading">
+        <div class="container"><span class="section-label">WELCOME TO PIZZA POINT</span><h1>Your <span>Account</span></h1></div>
+    </section>
+    <section class="account-section section">
+        <div class="account-panel">
+            <h2>Sign in or create an account</h2>
+            <div class="form-tabs" role="tablist" aria-label="Account options">
+                <button type="button" class="form-tab is-active" role="tab" id="login-tab" aria-selected="true" aria-controls="login-form">Sign in</button>
+                <button type="button" class="form-tab" role="tab" id="register-tab" aria-selected="false" aria-controls="register-form">Create account</button>
+            </div>
+            <form class="account-form" id="login-form" novalidate>
+                <label for="login-email">Email address</label>
+                <input id="login-email" name="email" type="email" autocomplete="email" required>
+                <span class="field-error" data-error-for="login-email"></span>
+                <label for="login-password">Password</label>
+                <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+                <span class="field-error" data-error-for="login-password"></span>
+                <button class="btn primary" type="submit">Sign in</button>
+                <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
+            <form class="account-form" id="register-form" novalidate hidden>
+                <label for="register-name">Full name</label>
+                <input id="register-name" name="name" type="text" autocomplete="name" required>
+                <span class="field-error" data-error-for="register-name"></span>
+                <label for="register-email">Email address</label>
+                <input id="register-email" name="email" type="email" autocomplete="email" required>
+                <span class="field-error" data-error-for="register-email"></span>
+                <label for="register-phone">Mobile number</label>
+                <input id="register-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" pattern="(?:\+?91[\s-]?)?[6-9][0-9]{9}" placeholder="10 digits, or include +91" required>
+                <span class="field-error" data-error-for="register-phone"></span>
+                <label for="register-password">Password</label>
+                <input id="register-password" name="password" type="password" autocomplete="new-password" aria-describedby="password-hint" required>
+                <span class="input-hint" id="password-hint">At least 8 characters, including uppercase, lowercase, and a number.</span>
+                <span class="field-error" data-error-for="register-password"></span>
+                <label for="register-confirm">Confirm password</label>
+                <input id="register-confirm" name="confirm" type="password" autocomplete="new-password" required>
+                <span class="field-error" data-error-for="register-confirm"></span>
+                <button class="btn primary" type="submit">Create account</button>
+                <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
+            <p class="account-note">This demo validates account details. Connect a secure authentication service to enable real sign-in.</p>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container footer-grid">
+        <div><a href="index.html" class="footer-logo">🍕 Pizza Point</a><p>Fresh pizza. Fresh happiness.</p></div>
+        <div><h4>Quick Links</h4><a href="index.html">Home</a><a href="about.html">About</a><a href="menu.html">Menu</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a href="account.html">Account</a></div>
+        <div><h4>Popular</h4><a href="menu.html">Margherita Pizza</a><a href="menu.html">Pizza Point Special</a></div>
+        <div><h4>Follow Us</h4><div class="socials"><a href="#">Instagram</a><a href="#">Facebook</a></div></div>
+    </div>
+    <div class="copyright"><p>© 2026 Pizza Point. All Rights Reserved.</p></div>
+</footer>
+<dialog class="feature-dialog search-dialog" id="search-dialog" aria-label="Search website">
+    <button class="dialog-close" type="button" aria-label="Close search">×</button>
+    <div class="dialog-panel"><h2>Search Pizza Point</h2><label for="site-search">Search the menu and website</label><input class="search-input" id="site-search" type="search" placeholder="Try “pizza” or “gallery”" autocomplete="off"><div class="search-results" id="search-results" role="status">Start typing to search the menu and website.</div></div>
+</dialog>
+<script src="dhyey.js" defer></script>
+</body>
+</html>
